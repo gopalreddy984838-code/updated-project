@@ -1,0 +1,18 @@
+aws_region = "ap-south-1"
+project_name = "enterprise-agentic-rag"
+github_repository = "YOUR_GITHUB_OWNER/YOUR_REPOSITORY"
+container_image_tag = "latest"
+
+# Replace with actual Secrets Manager ARNs created in AWS.
+app_secrets = {
+  JINA_API_KEY                = "arn:aws:secretsmanager:ap-south-1:ACCOUNT_ID:secret:JINA_API_KEY"
+  QDRANT_URL                  = "arn:aws:secretsmanager:ap-south-1:ACCOUNT_ID:secret:QDRANT_URL"
+  QDRANT_API_KEY              = "arn:aws:secretsmanager:ap-south-1:ACCOUNT_ID:secret:QDRANT_API_KEY"
+  NEON_DB_URL                 = "arn:aws:secretsmanager:ap-south-1:ACCOUNT_ID:secret:NEON_DB_URL"
+  UPSTASH_REDIS_REST_URL      = "arn:aws:secretsmanager:ap-south-1:ACCOUNT_ID:secret:UPSTASH_REDIS_REST_URL"
+  UPSTASH_REDIS_REST_TOKEN    = "arn:aws:secretsmanager:ap-south-1:ACCOUNT_ID:secret:UPSTASH_REDIS_REST_TOKEN"
+  LITELLM_MASTER_KEY          = "arn:aws:secretsmanager:ap-south-1:ACCOUNT_ID:secret:LITELLM_MASTER_KEY"
+  AICREDITS_API_KEY           = "arn:aws:secretsmanager:ap-south-1:ACCOUNT_ID:secret:AICREDITS_API_KEY"
+  AICREDITS_BASE_URL          = "arn:aws:secretsmanager:ap-south-1:ACCOUNT_ID:secret:AICREDITS_BASE_URL"
+  LOGFIRE_TOKEN               = "arn:aws:secretsmanager:ap-south-1:ACCOUNT_ID:secret:LOGFIRE_TOKEN"
+}

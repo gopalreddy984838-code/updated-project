@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+terraform/.terraform/
+terraform/*.tfstate*
+terraform/*.tfstate.backup
+terraform/.terraform.lock.hcl
+*.log
